@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Web Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Interactive Web Page 🚀</h1>
+        <button id="darkModeBtn">Toggle Dark Mode</button>
+    </header>
+
+    <!-- Dropdown Menu -->
+    <nav>
+        <button id="dropdownBtn">Menu ▼</button>
+        <ul id="dropdownMenu" class="dropdown-content">
+            <li><a href="#counterSection">Counter</a></li>
+            <li><a href="#faqSection">FAQ</a></li>
+            <li><a href="#formSection">Sign Up</a></li>
+            <li><a href="#tabsSection">Tabs</a></li>
+        </ul>
+    </nav>
+
+    <!-- Counter Section -->
+    <section id="counterSection">
+        <h2>Counter Game</h2>
+        <p>Click the button to increase the count:</p>
+        <button id="incrementBtn">Click me!</button>
+        <p>Count: <span id="count">0</span></p>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faqSection">
+        <h2>FAQ Section</h2>
+        <div class="faq-item">
+            <h3 class="faq-question">What is JavaScript?</h3>
+            <p class="faq-answer">JavaScript is a programming language that runs in the browser.</p>
+        </div>
+        <div class="faq-item">
+            <h3 class="faq-question">What is DOM?</h3>
+            <p class="faq-answer">DOM stands for Document Object Model and lets you interact with HTML elements.</p>
+        </div>
+    </section>
+
+    <!-- Sign Up Form -->
+    <section id="formSection">
+        <h2>Sign Up Form</h2>
+        <form id="signupForm">
+            <label for="name">Name:</label>
+            <input type="text" id="name" required>
+            <small class="error-message" id="nameError"></small>
+
+            <label for="email">Email:</label>
+            <input type="text" id="email" required>
+            <small class="error-message" id="emailError"></small>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" required>
+            <small class="error-message" id="passwordError"></small>
+
+            <button type="submit">Submit</button>
+        </form>
+        <p id="formSuccess"></p>
+    </section>
+
+    <!-- Tabbed Interface -->
+    <section id="tabsSection">
+        <h2>Tabbed Interface</h2>
+        <div class="tabs">
+            <button class="tab-btn active" data-tab="tab1">Tab 1</button>
+            <button class="tab-btn" data-tab="tab2">Tab 2</button>
+            <button class="tab-btn" data-tab="tab3">Tab 3</button>
+        </div>
+        <div class="tab-content active" id="tab1">
+            <p>This is content for Tab 1.</p>
+        </div>
+        <div class="tab-content" id="tab2">
+            <p>This is content for Tab 2.</p>
+        </div>
+        <div class="tab-content" id="tab3">
+            <p>This is content for Tab 3.</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
